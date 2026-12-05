@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" width="1920" height="800" role="img" aria-label="AgentBugHunter - cross-harness Agent Skills for bug hunting and external red-team work">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0714"/>
+      <stop offset="55%" stop-color="#120d22"/>
+      <stop offset="100%" stop-color="#0a1016"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="16%" cy="24%" r="48%">
+      <stop offset="0%" stop-color="#f6b44b" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#8b7cf6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8b7cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool2" cx="84%" cy="14%" r="40%">
+      <stop offset="0%" stop-color="#36d6c0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#36d6c0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" x="0" y="0" width="38" height="38" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2c2a40" opacity="0.6"/>
+    </pattern>
+    <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .sans{font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif}
+      .mono{font-family:ui-monospace,"JetBrains Mono","IBM Plex Mono","SF Mono",Menlo,monospace}
+      .muted{fill:#9d9bb0}
+      .dim{fill:#5f5d74}
+      .white{fill:#f8f7fc}
+      .red{fill:#a799ff}
+      .cyan{fill:#36d6c0}
+      .amber{fill:#f6b44b}
+    </style>
+  </defs>
+
+  <rect width="1920" height="800" fill="url(#bg)"/>
+  <rect width="1920" height="800" fill="url(#dots)"/>
+  <rect width="1920" height="800" fill="url(#warm)"/>
+  <rect width="1920" height="800" fill="url(#cool2)"/>
+
+  <!-- meta row -->
+  <g class="mono" font-size="12" letter-spacing="2.2">
+    <text x="80" y="52" class="dim">AGENTBUGHUNTER / V1.0.0 / CROSS-HARNESS AGENT SKILLS</text>
+    <text x="1840" y="52" text-anchor="end" class="muted">github.com/eltlh/AgentBugHunter</text>
+  </g>
+  <line x1="80" y1="72" x2="1840" y2="72" stroke="#201e30"/>
+
+  <!-- logo mark: hex node-scan, 150px -->
+  <g transform="translate(80 172) scale(1.5)" filter="url(#glow2)">
+    <polygon points="50,8 86.37,29 86.37,71 50,92 13.63,71 13.63,29" fill="none" stroke="#a799ff" stroke-width="2.5"/>
+    <g stroke="#f6b44b" stroke-width="1" opacity="0.45">
+      <line x1="50" y1="50" x2="50" y2="8"/>
+      <line x1="50" y1="50" x2="86.37" y2="29"/>
+      <line x1="50" y1="50" x2="86.37" y2="71"/>
+      <line x1="50" y1="50" x2="50" y2="92"/>
+      <line x1="50" y1="50" x2="13.63" y2="71"/>
+      <line x1="50" y1="50" x2="13.63" y2="29"/>
+    </g>
+    <g fill="#f6b44b">
+      <circle cx="50" cy="8" r="3.4"/>
+      <circle cx="86.37" cy="29" r="3.4"/>
+      <circle cx="86.37" cy="71" r="3.4"/>
+      <circle cx="50" cy="92" r="3.4"/>
+      <circle cx="13.63" cy="71" r="3.4"/>
+      <circle cx="13.63" cy="29" r="3.4"/>
+    </g>
+    <circle cx="45" cy="45" r="15" fill="none" stroke="#36d6c0" stroke-width="4"/>
+    <line x1="55.6" y1="55.6" x2="70" y2="70" stroke="#a799ff" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- title lockup -->
+  <g class="sans" font-weight="800">
+    <text x="290" y="264" font-size="100" letter-spacing="-2" class="white">Agent<tspan class="red" filter="url(#glow2)">BugHunter</tspan></text>
+  </g>
+  <line x1="784" y1="296" x2="1240" y2="296" stroke="#a799ff" stroke-width="3"/>
+
+  <!-- feature chips -->
+  <g class="mono" font-size="14" font-weight="700" letter-spacing="2.4">
+    <text x="290" y="336" class="white"><tspan class="red">&#9670; </tspan>MULTI-AGENT SKILLS</text>
+    <text x="700" y="336" class="white"><tspan class="red">&#9670; </tspan>DETERMINISTIC SCOPE ENGINE</text>
+    <text x="1120" y="336" class="white"><tspan class="red">&#9670; </tspan>CROSS-HARNESS INSTALL</text>
+  </g>
+  <text x="290" y="384" class="mono muted" font-size="19" letter-spacing="0.2">85 Agent Skills for bug hunting and external red-team work &#8212; Claude Code, OpenAI Codex, Cursor, and Devin.</text>
+
+  <!-- spec card -->
+  <g class="mono">
+    <rect x="1480" y="140" width="360" height="140" rx="10" fill="#0e0b18" stroke="#a799ff" stroke-width="1.4"/>
+    <circle cx="1506" cy="168" r="5" fill="#a799ff"/>
+    <text x="1522" y="173" font-size="13" font-weight="800" letter-spacing="2.5" class="red">V1.0.0 RELEASE</text>
+    <line x1="1504" y1="190" x2="1816" y2="190" stroke="#2c2a40"/>
+    <text x="1504" y="215" font-size="11" letter-spacing="2" class="dim">CHANNEL</text>
+    <text x="1816" y="215" text-anchor="end" font-size="12" class="white">main &#183; MIT</text>
+    <text x="1504" y="239" font-size="11" letter-spacing="2" class="dim">AUTHOR</text>
+    <text x="1816" y="239" text-anchor="end" font-size="12" class="white">Sachin Sharma</text>
+    <text x="1504" y="263" font-size="11" letter-spacing="2" class="dim">UPDATED</text>
+    <text x="1816" y="263" text-anchor="end" font-size="12" class="white">2026-12</text>
+  </g>
+
+  <!-- core capabilities -->
+  <g class="mono" transform="translate(80 446)">
+    <text x="0" y="0" font-size="11" letter-spacing="3" font-weight="800" class="dim">CORE CAPABILITIES</text>
+    <line x1="195" y1="-4" x2="1760" y2="-4" stroke="#201e30"/>
+    <g font-size="13">
+      <text x="0" y="40" class="red" font-weight="800">&#9670;</text>
+      <text x="24" y="40" class="white" font-weight="800" letter-spacing="1.5">DETERMINISTIC SCOPE GATE</text>
+      <text x="24" y="60" class="muted">fail-closed host / CIDR / IDN matching</text>
+
+      <text x="600" y="40" class="red" font-weight="800">&#9670;</text>
+      <text x="624" y="40" class="white" font-weight="800" letter-spacing="1.5">7-QUESTION VALIDATION GATE</text>
+      <text x="624" y="60" class="muted">kills false positives before reports</text>
+
+      <text x="1200" y="40" class="red" font-weight="800">&#9670;</text>
+      <text x="1224" y="40" class="white" font-weight="800" letter-spacing="1.5">CROSS-HARNESS INSTALL</text>
+      <text x="1224" y="60" class="muted">Claude Code &#183; Codex &#183; Cursor &#183; Devin</text>
+
+      <text x="0" y="96" class="red" font-weight="800">&#9670;</text>
+      <text x="24" y="96" class="white" font-weight="800" letter-spacing="1.5">REGRESSION DIFFING</text>
+      <text x="24" y="116" class="muted">cbh diff flags only what changed</text>
+
+      <text x="600" y="96" class="red" font-weight="800">&#9670;</text>
+      <text x="624" y="96" class="white" font-weight="800" letter-spacing="1.5">LEAK-PROOF TELEMETRY</text>
+      <text x="624" y="116" class="muted">opt-in metrics, never target-identifying</text>
+
+      <text x="1200" y="96" class="red" font-weight="800">&#9670;</text>
+      <text x="1224" y="96" class="white" font-weight="800" letter-spacing="1.5">BURP + HACKERONE MCP</text>
+      <text x="1224" y="116" class="muted">live proxy history, program scope import</text>
+    </g>
+  </g>
+
+  <!-- stats band -->
+  <g transform="translate(80 592)">
+    <line x1="0" y1="0" x2="1760" y2="0" stroke="#2c2a40"/>
+    <line x1="842" y1="0" x2="918" y2="0" stroke="#a799ff" stroke-width="3"/>
+    <g class="sans" font-weight="800" text-anchor="middle">
+      <text x="147" y="66" font-size="52" class="red">85</text>
+      <text x="440" y="66" font-size="52" class="red">16</text>
+      <text x="733" y="66" font-size="52" class="red">58</text>
+      <text x="1027" y="66" font-size="52" class="red">681</text>
+      <text x="1320" y="66" font-size="52" class="cyan">4</text>
+      <text x="1613" y="66" font-size="52" class="amber">MIT</text>
+    </g>
+    <g class="mono" font-size="11" font-weight="800" letter-spacing="3" text-anchor="middle">
+      <text x="147" y="100" class="muted">SKILLS</text>
+      <text x="440" y="100" class="muted">COMMANDS</text>
+      <text x="733" y="100" class="muted">HUNT MODULES</text>
+      <text x="1027" y="100" class="muted">H1 REPORTS</text>
+      <text x="1320" y="100" class="muted">HARNESSES</text>
+      <text x="1613" y="100" class="muted">LICENSE</text>
+    </g>
+  </g>
+
+  <!-- terminal -->
+  <g class="mono" transform="translate(80 700)">
+    <rect x="0" y="0" width="1760" height="76" rx="10" fill="#0e0b18" stroke="#2c2a40"/>
+    <circle cx="24" cy="19" r="4" fill="#a799ff"/>
+    <circle cx="40" cy="19" r="4" fill="#5f5d74"/>
+    <circle cx="56" cy="19" r="4" fill="#5f5d74"/>
+    <text x="84" y="23" font-size="11" letter-spacing="1.6" class="dim">agent skills session &#183; ~/.claude/skills + ~/.agents/skills (codex / cursor / devin)</text>
+    <line x1="0" y1="34" x2="1760" y2="34" stroke="#201e30"/>
+    <text x="24" y="58" font-size="13" font-weight="800" class="red">&gt;</text>
+    <text x="48" y="58" font-size="13" class="white">cbh install --harness all --scope user</text>
+    <text x="462" y="58" font-size="12" class="dim"># 85 skills across Claude Code, OpenAI Codex, Cursor, and Devin</text>
+    <text x="1736" y="58" font-size="12" text-anchor="end" class="red" font-weight="800">RECON &#183; HUNT &#183; VALIDATE &#183; SHIP</text>
+  </g>
+</svg>

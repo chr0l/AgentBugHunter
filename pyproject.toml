@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-bughunter"
+version = "1.0.0"
+description = "cbh — portable security-research workflow for Claude, Codex, Cursor, and Devin"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sachin Sharma" }]
+keywords = ["security", "bug-bounty", "recon", "claude", "codex", "cursor", "devin", "pentest"]
+dependencies = []
+
+[project.optional-dependencies]
+# `requests` is optional — cbh falls back to urllib when it's absent.
+http = ["requests"]
+
+[project.urls]
+Homepage = "https://github.com/eltlh/AgentBugHunter"
+Documentation = "https://github.com/eltlh/AgentBugHunter/blob/main/docs/cbh-cli.md"
+
+[project.scripts]
+cbh = "cbh.cli:main"
+
+[tool.setuptools]
+packages = [
+    "cbh",
+    "cbh.agents",
+    "cbh.engine",
+    "cbh.harness",
+]
+
+[tool.setuptools.package-data]
+cbh = ["data/*.json"]

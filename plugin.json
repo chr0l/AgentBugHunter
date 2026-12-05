@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "claude-bughunter",
+  "description": "Portable bug-bounty and external red-team workflow with 85 agent skills, validation gates, deterministic scope enforcement, recon, triage, reporting, and MCP integrations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sachin Sharma",
+    "url": "https://github.com/eltlh"
+  },
+  "homepage": "https://eltlh.github.io/AgentBugHunter",
+  "repository": "https://github.com/eltlh/AgentBugHunter",
+  "license": "MIT"
+}

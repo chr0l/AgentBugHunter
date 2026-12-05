@@ -1,0 +1,21 @@
+{
+  "name": "claude-bughunter",
+  "description": "Portable bug-bounty and external red-team workflow with 85 agent skills, deterministic scope enforcement, recon, validation, reporting, and MCP integrations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sachin Sharma"
+  },
+  "homepage": "https://eltlh.github.io/AgentBugHunter",
+  "repository": "https://github.com/eltlh/AgentBugHunter",
+  "license": "MIT",
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.cursor.json",
+  "keywords": [
+    "security",
+    "bug-bounty",
+    "red-team",
+    "pentest",
+    "recon"
+  ]
+}
