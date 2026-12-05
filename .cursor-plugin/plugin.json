@@ -5,8 +5,8 @@
   "author": {
     "name": "Sachin Sharma"
   },
-  "homepage": "https://eltlh.github.io/AgentBugHunter",
-  "repository": "https://github.com/eltlh/AgentBugHunter",
+  "homepage": "https://chr0l.github.io/AgentBugHunter",
+  "repository": "https://github.com/chr0l/AgentBugHunter",
   "license": "MIT",
   "skills": "./skills/",
   "commands": "./commands/",

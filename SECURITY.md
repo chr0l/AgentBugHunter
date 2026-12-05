@@ -70,7 +70,7 @@ If you find a skill or script in this repo that could be abused, see **Reporting
 
 If you discover a security issue in **this repository itself** (not in a target you're hunting):
 
-- **Skill content** that you believe could enable abuse against unauthorized targets without commensurate defensive value: open a GitHub issue with the `security` label, or contact the author at the address listed on the [GitHub profile](https://github.com/eltlh).
+- **Skill content** that you believe could enable abuse against unauthorized targets without commensurate defensive value: open a GitHub issue with the `security` label, or contact the author at the address listed on the [GitHub profile](https://github.com/chr0l).
 - **Vulnerabilities in installer scripts** (`scripts/install.sh`, `scripts/install-community-skills.sh`, `scripts/hunt.sh` on macOS/Linux; their `scripts/*.ps1` counterparts on Windows): same channels.
 - **Sensitive content accidentally shipped** (engagement-specific data, real account UIDs, real bounty amounts): flag immediately — these will be sanitized in a follow-up commit.
 

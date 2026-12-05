@@ -4,10 +4,10 @@
   "version": "1.0.0",
   "author": {
     "name": "Sachin Sharma",
-    "url": "https://github.com/eltlh"
+    "url": "https://github.com/chr0l"
   },
-  "homepage": "https://eltlh.github.io/AgentBugHunter",
-  "repository": "https://github.com/eltlh/AgentBugHunter",
+  "homepage": "https://chr0l.github.io/AgentBugHunter",
+  "repository": "https://github.com/chr0l/AgentBugHunter",
   "license": "MIT",
   "userConfig": {
     "hackerone_api_username": {

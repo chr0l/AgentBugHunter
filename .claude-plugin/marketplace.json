@@ -1,8 +1,8 @@
 {
-  "name": "eltlh",
+  "name": "chr0l",
   "owner": {
     "name": "Sachin Sharma",
-    "url": "https://github.com/eltlh"
+    "url": "https://github.com/chr0l"
   },
   "metadata": {
     "description": "Offensive-security skill bundles for Claude Code by ElementalSoul.",
@@ -16,9 +16,9 @@
       "version": "1.0.0",
       "author": {
         "name": "Sachin Sharma",
-        "url": "https://github.com/eltlh"
+        "url": "https://github.com/chr0l"
       },
-      "homepage": "https://eltlh.github.io/AgentBugHunter",
+      "homepage": "https://chr0l.github.io/AgentBugHunter",
       "category": "security",
       "tags": [
         "security",

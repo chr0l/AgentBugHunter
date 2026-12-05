@@ -7,7 +7,7 @@ description: >-
   matrices, deterministic scope enforcement, and Burp/HackerOne MCP integration.
 remote_theme: just-the-docs/just-the-docs
 
-url: "https://eltlh.github.io"
+url: "https://chr0l.github.io"
 baseurl: "/AgentBugHunter"
 
 # Search (just-the-docs built-in)
@@ -19,7 +19,7 @@ search:
 # Repo links in the nav footer
 aux_links:
   "GitHub":
-    - "https://github.com/eltlh/AgentBugHunter"
+    - "https://github.com/chr0l/AgentBugHunter"
   "Sponsor — ApiSmart":
     - "https://www.apismart.ai/"
 aux_links_new_tab: true

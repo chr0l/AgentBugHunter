@@ -19,7 +19,7 @@ and Devin. The host agent supplies judgment; `cbh` enforces boundaries.
 
 [Get started](#quickstart){: .btn .btn-primary .mr-2 }
 [Browse the skill catalog](./skills.html){: .btn }
-[View on GitHub](https://github.com/eltlh/AgentBugHunter){: .btn }
+[View on GitHub](https://github.com/chr0l/AgentBugHunter){: .btn }
 
 ---
 
@@ -38,7 +38,7 @@ and Devin. The host agent supplies judgment; `cbh` enforces boundaries.
 ## Quickstart
 
 ```bash
-git clone https://github.com/eltlh/AgentBugHunter.git
+git clone https://github.com/chr0l/AgentBugHunter.git
 cd AgentBugHunter
 python3 -m pip install -e .
 cbh install --harness all --scope user
@@ -53,15 +53,15 @@ the relevant skill loads automatically:
   rank the attack surface.
 ```
 
-See the full [Installation guide](https://github.com/eltlh/AgentBugHunter/blob/main/INSTALL.md)
-and [Usage guide](https://github.com/eltlh/AgentBugHunter/blob/main/USAGE.md).
+See the full [Installation guide](https://github.com/chr0l/AgentBugHunter/blob/main/INSTALL.md)
+and [Usage guide](https://github.com/chr0l/AgentBugHunter/blob/main/USAGE.md).
 
 ## Stay in scope
 
 This bundle is for assets you **own** or are **authorized to assess** (in-scope
 bug-bounty programs, signed-RoE pentests, CTFs, your own lab). It ships
 validation gates that auto-trigger on ambiguity. See the
-[Security policy](https://github.com/eltlh/AgentBugHunter/blob/main/SECURITY.md).
+[Security policy](https://github.com/chr0l/AgentBugHunter/blob/main/SECURITY.md).
 
 ---
 

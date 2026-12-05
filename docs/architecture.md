@@ -301,7 +301,7 @@ Tools the skills call into during the workflow.
 
 ## Further reading
 
-- [USAGE.md](https://github.com/eltlh/AgentBugHunter/blob/main/USAGE.md) — full usage walkthrough with worked example
-- [INSTALL.md](https://github.com/eltlh/AgentBugHunter/blob/main/INSTALL.md) — step-by-step setup
+- [USAGE.md](https://github.com/chr0l/AgentBugHunter/blob/main/USAGE.md) — full usage walkthrough with worked example
+- [INSTALL.md](https://github.com/chr0l/AgentBugHunter/blob/main/INSTALL.md) — step-by-step setup
 - [docs/credits.md](credits.md) — full attribution to upstream sources
 - [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty) — vendored foundation

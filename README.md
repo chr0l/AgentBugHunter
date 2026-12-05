@@ -4,7 +4,7 @@
 
 > A portable security-research workflow for **Claude Code, OpenAI Codex, Cursor, and Devin** · **85 agent skills** · 16 workflows · deterministic scope enforcement · **681 disclosed-report patterns** across 24 core vulnerability classes · enterprise identity and infrastructure attack matrices · Burp and HackerOne MCP integrations.
 
-Built by **[EL](https://gtihub.com/eltlh)** — Bug Hunting & GenAI Security Research.
+Built by **[EL](https://github.com/chr0l)** — Bug Hunting & GenAI Security Research.
 
 ## What is this?
 
@@ -26,7 +26,7 @@ All triggered automatically by topic — describe what you're testing in plain E
 **Recommended — install the harness adapters from a clone:**
 
 ```bash
-git clone https://github.com/eltlh/AgentBugHunter.git
+git clone https://github.com/chr0l/AgentBugHunter.git
 cd AgentBugHunter
 python3 -m pip install -e .
 cbh install --harness all --scope user
@@ -47,8 +47,8 @@ Project mode keeps the agent configuration with the engagement or repository. Co
 **Claude plugin option.** From inside Claude Code:
 
 ```text
-/plugin marketplace add eltlh/AgentBugHunter
-/plugin install claude-bughunter@eltlh
+/plugin marketplace add chr0l/AgentBugHunter
+/plugin install claude-bughunter@chr0l
 ```
 
 All 85 skills + 16 commands load namespaced under `claude-bughunter:` and update when you bump the plugin version — no files copied into `~/.claude/`.
@@ -58,7 +58,7 @@ All 85 skills + 16 commands load namespaced under `claude-bughunter:` and update
 **Compatibility installers.** The original shell installers remain available, but `cbh install` is now the canonical cross-platform path.
 
 ```bash
-git clone https://github.com/eltlh/AgentBugHunter.git
+git clone https://github.com/chr0l/AgentBugHunter.git
 cd AgentBugHunter
 ```
 
@@ -80,7 +80,7 @@ Both copy the skills + commands into `~/.claude/` (macOS/Linux) or `%USERPROFILE
 | **B — copy install** | ✅ copied into `~/.claude/`             | ✅ from the clone          | ✅ from the clone |
 
 The plugin is the fastest path to the skills + slash commands. The terminal-native
-`cbh` runner installs standalone — `pipx install claude-bughunter` (or `pipx install git+https://github.com/eltlh/AgentBugHunter` for the tip of main)
+`cbh` runner installs standalone — `pipx install claude-bughunter` (or `pipx install git+https://github.com/chr0l/AgentBugHunter` for the tip of main)
 — so plugin users can add it without a full clone (see [`cbh` CLI](docs/cbh-cli.md)).
 The `hunt` engagement scaffolder ships with the clone (Option B).
 
@@ -129,7 +129,7 @@ Claude retains native slash commands. The other harnesses receive the same workf
 
 ## Star History
 
-<a href="https://github.com/eltlh/AgentBugHunter/stargazers">
+<a href="https://github.com/chr0l/AgentBugHunter/stargazers">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="assets/star-history-dark.svg" />
    <source media="(prefers-color-scheme: light)" srcset="assets/star-history-light.svg" />
@@ -236,7 +236,7 @@ for exactly this reason — engagement context belongs in the session explicitly
 | [`docs/architecture.md`](docs/architecture.md) | 6-phase architecture · skill-to-phase mapping · engagement composition                                                |
 | [`docs/cbh-cli.md`](docs/cbh-cli.md)           | `cbh` CLI — native runner orchestrating recon + classify + triage + report                                            |
 | [`docs/cve-coverage.md`](docs/cve-coverage.md) | CISA KEV coverage snapshot — refreshed weekly via the workflow template at `docs/automation/cve-refresh.yml.template` |
-| [`docs/credits.md`](docs/credits.md)           | Full attribution: 43 original skills + 8 vendored from upstream                                                       |
+| [`docs/credits.md`](docs/credits.md)           | Full attribution for all 85 skills + 16 commands, by origin (original / community / vendored)                        |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md)           | PR guidelines · skill quality standards · scope                                                                       |
 | [`SECURITY.md`](SECURITY.md)                   | Authorized-use posture · responsible disclosure · what's excluded                                                     |
 | [`LICENSE`](LICENSE)                           | MIT                                                                                                                   |
@@ -287,7 +287,7 @@ The per-class `hunt-*` skills address gap-zero (_"what should I look for in weba
 
 Operational tradecraft accumulated across bug-bounty engagements and authorized pentests, codified into Claude skills. Platform-agnostic — slot into any engagement workflow you already use, or none.
 
-**Author:** [EL](https://github.com/eltlh) · GenAI Security Research
+**Author:** [EL](https://github.com/chr0l) · GenAI Security Research
 
 ## License
 

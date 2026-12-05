@@ -47,4 +47,4 @@ Initial release.
 - **CI** — skill linting, leak-guard scanning, install smoke tests, doc-count
   checks, and an eval harness (`.github/workflows/`).
 
-[1.0.0]: https://github.com/eltlh/AgentBugHunter/releases/tag/v1.0.0
+[1.0.0]: https://github.com/chr0l/AgentBugHunter/releases/tag/v1.0.0

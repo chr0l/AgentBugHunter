@@ -617,8 +617,8 @@ PAGE_HTML = r"""<!DOCTYPE html>
     <div class="meta">
       <span class="pill"><span class="bl"></span> Operational</span>
       <span class="kv">VERSION <b>v2.1.1</b> · MIT</span>
-      <span class="kv">AUTHOR <b>@eltlh</b></span>
-      <a class="kv" href="https://github.com/eltlh/OSINT-Agent" target="_blank" rel="noopener">REPO <b>github.com/eltlh/OSINT-Agent</b></a>
+      <span class="kv">AUTHOR <b>@chr0l</b></span>
+      <a class="kv" href="https://github.com/chr0l/OSINT-Agent" target="_blank" rel="noopener">REPO <b>github.com/chr0l/OSINT-Agent</b></a>
     </div>
   </header>
 

@@ -36,7 +36,7 @@ New-Item -ItemType Directory -Force -Path "$HOME\security-research"
 cd "$HOME\security-research"
 
 # both
-git clone https://github.com/eltlh/AgentBugHunter.git
+git clone https://github.com/chr0l/AgentBugHunter.git
 cd AgentBugHunter
 ```
 
@@ -236,11 +236,11 @@ This removes the bundle's skills, slash commands, the `hunt.sh`/`hunt.ps1` scrip
 shell-rc source line. Extra harness copies are removed only when the installer
 recorded that it installed to the harness. If you installed extra harness copies
 with an older installer, remove those copies manually. Skills you also installed from the **sister bundle**
-[OSINT-Agent](https://github.com/eltlh/OSINT-Agent) — `offensive-osint`
+[OSINT-Agent](https://github.com/chr0l/OSINT-Agent) — `offensive-osint`
 and `osint-methodology` — are **kept** if OSINT-Agent's manifest still claims them,
 so uninstalling one bundle never breaks the other. (Install backups under
 `~/.claude/install-backups/` are left in place; delete them manually if you want.)
 
-If you installed via the **plugin** instead of the script: `/plugin uninstall claude-bughunter@eltlh`.
+If you installed via the **plugin** instead of the script: `/plugin uninstall claude-bughunter@chr0l`.
 
 Burp MCP, if you wired it, is removed separately: `claude mcp remove burp`.

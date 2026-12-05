@@ -10,7 +10,7 @@ automated by `.github/workflows/publish.yml` using **PyPI Trusted Publishing**
    token is ever needed): on <https://pypi.org/manage/account/publishing/> add a
    *pending publisher* with exactly:
    - PyPI project name: `claude-bughunter`
-   - Owner: `eltlh`
+   - Owner: `chr0l`
    - Repository: `AgentBugHunter`
    - Workflow name: `publish.yml`
    - Environment name: `pypi`
@@ -49,7 +49,7 @@ Flip the install docs from the git URL to the released package (three spots):
 ```bash
 pipx install claude-bughunter      # released, version-pinnable
 # or, for the unreleased tip of main:
-pipx install git+https://github.com/eltlh/AgentBugHunter
+pipx install git+https://github.com/chr0l/AgentBugHunter
 ```
 
 ## Verifying a build locally (optional, no publish)

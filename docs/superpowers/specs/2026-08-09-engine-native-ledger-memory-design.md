@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-09
 **Status:** approved design (scoped to Option A), pre-implementation
-**Repo:** eltlh/AgentBugHunter
+**Repo:** chr0l/AgentBugHunter
 
 ## Context
 

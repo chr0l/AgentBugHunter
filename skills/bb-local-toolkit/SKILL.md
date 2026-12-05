@@ -1537,11 +1537,11 @@ fetch this file on its own:
 
 ```bash
 # Plugin (recommended)
-/plugin marketplace add eltlh/AgentBugHunter
-/plugin install claude-bughunter@eltlh
+/plugin marketplace add chr0l/AgentBugHunter
+/plugin install claude-bughunter@chr0l
 
 # or clone + run the installer
-git clone https://github.com/eltlh/AgentBugHunter.git
+git clone https://github.com/chr0l/AgentBugHunter.git
 cd AgentBugHunter && bash scripts/install.sh
 ```
 

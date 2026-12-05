@@ -18,8 +18,8 @@ dependencies = []
 http = ["requests"]
 
 [project.urls]
-Homepage = "https://github.com/eltlh/AgentBugHunter"
-Documentation = "https://github.com/eltlh/AgentBugHunter/blob/main/docs/cbh-cli.md"
+Homepage = "https://github.com/chr0l/AgentBugHunter"
+Documentation = "https://github.com/chr0l/AgentBugHunter/blob/main/docs/cbh-cli.md"
 
 [project.scripts]
 cbh = "cbh.cli:main"

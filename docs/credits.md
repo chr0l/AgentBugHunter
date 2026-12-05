@@ -219,6 +219,6 @@ Engagement-specific identifiers (target names, domains, account UIDs, IPs, endpo
 
 ## License notes
 
-- Original work in this repo is dual-licensed: code (`*.py`, `*.sh`) under [MIT](https://github.com/eltlh/AgentBugHunter/blob/main/LICENSE), content (skill methodology, wordlists, regex catalogs, rubrics, docs) under [CC BY 4.0](https://github.com/eltlh/AgentBugHunter/blob/main/LICENSE-CONTENT)
+- Original work in this repo is dual-licensed: code (`*.py`, `*.sh`) under [MIT](https://github.com/chr0l/AgentBugHunter/blob/main/LICENSE), content (skill methodology, wordlists, regex catalogs, rubrics, docs) under [CC BY 4.0](https://github.com/chr0l/AgentBugHunter/blob/main/LICENSE-CONTENT)
 - Vendored upstream skills retain their original licenses — typically MIT but verify each upstream source above
 - If you're an upstream author and want attribution adjusted, removed, or expanded, open an issue

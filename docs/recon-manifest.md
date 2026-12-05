@@ -1,7 +1,7 @@
 # Recon → Hunt Manifest
 
 `manifest.json` is the data contract between the **recon** phase
-([OSINT-Agent](https://github.com/eltlh/OSINT-Agent) · `offensive-osint` ·
+([OSINT-Agent](https://github.com/chr0l/OSINT-Agent) · `offensive-osint` ·
 `cbh recon`) and the **hunt** phase (AgentBugHunter · `hunt` · `cbh surface` · `/hunt`).
 One file, written to `recon/<target>/manifest.json`, that the hunt side ingests so recon
 output flows straight into the engagement instead of being re-typed.
